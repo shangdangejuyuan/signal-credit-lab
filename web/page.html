@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Signal &amp; Credit Lab</title>
+  <style>/*__CSS__*/</style>
+</head>
+<body>
+  <header><div class="top wrap">
+    <div class="brand">
+      <svg aria-hidden="true" width="42" height="34" viewBox="0 0 42 34">
+        <path d="M2 19H8L13 6L19 28L25 11L29 19H39" stroke="#73e4ca" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+        <circle cx="36" cy="6" r="3" fill="#ffa17b"/>
+      </svg>
+      Signal &amp; Credit <span>Lab</span>
+    </div>
+    <nav aria-label="实验"><a href="#radio" id="go-radio">通信算法</a><a href="#credit" id="go-credit">银行风控</a></nav>
+    <a class="repo" href="https://github.com/shangdangejuyuan/signal-credit-lab" target="_blank" rel="noopener">GitHub 源码 <span>↗</span></a>
+  </div></header>
+  <main class="wrap">
+    <div class="intro"><div><h1 id="title"></h1><p id="description"></p></div>
+    <button id="export" class="outline"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M10 2v11m-5-5 5 5 5-5M3 13v4h14v-4"/></svg>导出 CSV</button></div>
+    <section class="controls" aria-label="实验参数">
+      <div class="pick"><strong id="choice"></strong><div id="options" class="seg"></div></div>
+      <div class="adjust"><label for="range" id="slider-title"></label><input type="range" id="range"><output for="range" id="readout"></output></div>
+      <button class="outline" id="reset">恢复默认</button>
+    </section>
+    <div class="plots">
+      <section class="panel">
+        <div class="pHeading"><h2 id="main-heading"></h2><div class="legend" id="legend"></div></div>
+        <div class="stats" id="stats" aria-live="polite"></div>
+        <div class="plot" id="chart"></div>
+        <p class="caption" id="chart-info"></p>
+      </section>
+      <section class="panel">
+        <div class="pHeading"><h2 id="aux-heading"></h2><div id="detectors" class="seg mini"></div></div>
+        <div id="extra"></div>
+        <div class="plot" id="aux"></div>
+        <p class="caption" id="aux-info"></p>
+      </section>
+    </div>
+    <div class="finding"><strong id="finding-title"></strong><span id="finding"></span></div>
+    <details id="audit"><summary id="audit-title"></summary><div id="audit-data"></div></details>
+    <details id="how"><summary>实验方法与适用边界</summary><div id="notes"></div></details>
+  </main>
+  <footer class="wrap"><span>Signal &amp; Credit Lab</span><a id="method">复现步骤与测试 ↗</a></footer>
+  <script id="dataset" type="application/json">__DATA__</script>
+  <script>/*__JS__*/</script>
+</body>
+</html>
